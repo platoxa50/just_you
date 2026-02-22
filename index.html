@@ -3,31 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Просто ты</title>
+    <title>Просто ты — мини соцсеть</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="icon.png" type="image/png"> <!-- Добавляем иконку -->
+    <link rel="icon" href="icon.png" type="image/png">
 </head>
 <body>
-    <div class="container">
-        <h1>Просто ты</h1>
-        <div class="user-form">
-            <input type="text" id="username" placeholder="Введите имя">
-            <input type="url" id="icon" placeholder="Ссылка на иконку">
-            <button id="addUserBtn">Добавить пользователя</button>
-        </div>
-        <div class="post-form">
-            <textarea id="postContent" placeholder="Ваш пост..."></textarea>
-            <button id="addPostBtn">Добавить пост</button>
-        </div>
-        <div id="posts" class="posts"></div>
+    <div class="app-shell">
+        <header class="topbar">
+            <div>
+                <h1>Просто ты</h1>
+                <p class="subtitle">Мини-соцсеть с профилями, лентой, лайками и комментариями</p>
+            </div>
+            <div class="active-user-card" id="activeUserCard"></div>
+        </header>
+
+        <main class="grid">
+            <section class="panel">
+                <h2>Профили</h2>
+                <div class="stack">
+                    <input type="text" id="username" placeholder="Имя пользователя">
+                    <input type="url" id="icon" placeholder="Ссылка на аватар (необязательно)">
+                    <button id="addUserBtn">Создать профиль</button>
+                </div>
+                <div id="users" class="users-list"></div>
+            </section>
+
+            <section class="panel panel-wide">
+                <h2>Лента</h2>
+                <div class="stack">
+                    <textarea id="postContent" placeholder="Что у вас нового?"></textarea>
+                    <div class="post-controls">
+                        <input type="search" id="searchInput" placeholder="Поиск по ленте...">
+                        <button id="addPostBtn">Опубликовать</button>
+                    </div>
+                </div>
+                <div id="posts" class="posts"></div>
+            </section>
+        </main>
     </div>
 
     <script src="script.js"></script>
 </body>
-</html>
-<html>
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    </head>
-    <body>Verification: 5dfb7c9f0552320b</body>
 </html>
